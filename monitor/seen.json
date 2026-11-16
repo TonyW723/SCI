@@ -604,5 +604,29 @@
     "business": "Volvo Cars (with Cambridge Mobile Telematics)",
     "summary": "Launched a \"Safety Coach\" app giving each driver a dynamic, personal Safety Coach score, starting in Sweden and Norway.",
     "date_first_seen": "2026-11-09"
+  },
+  {
+    "url": "https://www.linkedin.com/pulse/safety-manager-whats-name-jan-peeters",
+    "business": "Jan Peeters (author)",
+    "summary": "LinkedIn Pulse article \"Safety Manager - What's in a name?\" arguing the title \"Safety Coach\" better reflects the role than \"Safety Manager\".",
+    "date_first_seen": "2026-11-16"
+  },
+  {
+    "url": "https://www.prnewswire.com/news-releases/suffolk-partners-with-arrowsights-intelligent-video-coaching-solution-to-radically-improve-jobsite-construction-safety-302716397.html",
+    "business": "Arrowsight (with Suffolk)",
+    "summary": "Safety technology company providing an \"Intelligent Video Coaching Solution\" - fixed-point cameras plus human-led video review to flag risky and exemplary jobsite safety behaviours daily.",
+    "date_first_seen": "2026-11-16"
+  },
+  {
+    "url": "https://www.memic.com/workplace-safety/safety-net-blog/how-safety-coaching-influences-workplace-behavior-and-reduces-risk",
+    "business": "MEMIC",
+    "summary": "Workers' comp insurer blog post \"How Safety Coaching Influences Workplace Behavior and Reduces Risk\", framing coaching as reducing comp risk.",
+    "date_first_seen": "2026-11-16"
+  },
+  {
+    "url": "https://www.atlantictraining.com/blog/safety-culture-transformation",
+    "business": "Atlantic Training",
+    "summary": "\"Safety Culture Transformation: 2026 Guide for EHS Leaders\" promoting peer-to-peer coaching over top-down enforcement.",
+    "date_first_seen": "2026-11-16"
   }
 ]
