@@ -670,5 +670,23 @@
     "business": "Ramp Health (with Soter Analytics)",
     "summary": "Pairs AI (via Soter Analytics) with personalised safety coaching as part of its injury-prevention service.",
     "date_first_seen": "2026-11-23"
+  },
+  {
+    "url": "https://shoal-safetyinnumbers.com/service/behavioural-safety-coaching/",
+    "business": "Shoal (UK)",
+    "summary": "\"Behavioural Safety Coaching\" service alongside safety campaigns, with a focus on in-depth education on behavioural safety.",
+    "date_first_seen": "2026-11-30"
+  },
+  {
+    "url": "https://safetybuiltin.com/from-compliance-to-culture-safety-leadership-workshops/",
+    "business": "Safety Built In",
+    "summary": "\"From Compliance to Culture\" safety leadership workshops.",
+    "date_first_seen": "2026-11-30"
+  },
+  {
+    "url": "https://ehscoach.com/",
+    "business": "EHSCOACH.COM",
+    "summary": "Safety coaching focused on leadership, aimed at building a strong safety culture.",
+    "date_first_seen": "2026-11-30"
   }
 ]
