@@ -32,11 +32,12 @@
       "baseline_date": "2026-12-09"
     },
     {
-      "name": "Metasphere",
-      "website": "TBC - not found online; confirm with Tony",
-      "region": "AU (assumed)",
+      "name": "Power Skills Development",
+      "website": "https://www.powerskillsdevelopment.com/",
+      "region": "TBC",
       "added_by": "Tony",
-      "baseline": "Unknown - website not yet identified.",
+      "fetch_note": "Site is on Kajabi behind Cloudflare and blocks automated reads; check via web search instead.",
+      "baseline": "Founder Janna Jones. Coaching for individuals/organisations to 'lead with courage, clarity and connection'; audience includes safety leaders and HR/OD leaders. 1:1 Coaching, 6-month intensive (eight 45-min sessions). No safety-specific program seen yet.",
       "baseline_date": "2026-12-09"
     },
     {
@@ -50,7 +51,7 @@
     {
       "name": "Paradigm Safety Consulting",
       "website": "https://www.paradigmsafety.com.au/",
-      "region": "AU (WA)",
+      "region": "AU (WA) - confirmed by Tony",
       "added_by": "Tony",
       "baseline": "Safety culture assessments and improvement strategies, leadership engagement and team mentoring for WA high-risk industries. No named coaching program found.",
       "baseline_date": "2026-12-09"

@@ -54,7 +54,8 @@ change what the monitor does; the next run picks it up.
      the WebFetch tool cannot resolve them, so don't use it). Also look
      at their news/blog/events pages where linked. Add web search on the
      competitor's name plus terms like "coaching", "safety leadership",
-     "course", "2026"/"2027". If a site fails, say so in the digest.
+     "course", "2026"/"2027". Where a competitor has a `fetch_note`,
+     follow it. If a site fails, say so in the digest.
      A new competitor needs its host added to the environment allowlist
      (ask Tony to approve).
    - Only report a change you can tie to a source. If a competitor's
