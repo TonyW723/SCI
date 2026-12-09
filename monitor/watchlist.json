@@ -7,6 +7,12 @@
         "safetycoach.com",
         "linkedin.com/company/safety-coach-pty-ltd"
       ]
+    },
+    {
+      "name": "New View Safety Coach (David Wollage, SCI director)",
+      "domains": [
+        "newviewsafetycoach.com.au"
+      ]
     }
   ],
   "competitors": [
@@ -129,6 +135,15 @@
       "region": "US/Global",
       "added_by": "Claude",
       "baseline": "Executive Safety Coaching subscription membership (monthly sessions); BBS 2.0 coaching model; coached Sempra senior leaders (2024).",
+      "baseline_date": "2026-12-09"
+    },
+    {
+      "name": "Southpac International Group (incl. HOPLAB)",
+      "website": "https://southpacinternational.com/news/",
+      "region": "AU/NZ/Asia Pacific",
+      "added_by": "Tony",
+      "fetch_note": "Read the news page and https://hoplab.org/courses/safety-leadership-program. Public dates on HOPLAB load by script and are not readable; find them via web search.",
+      "baseline": "Safety Leadership Program grounded in HOP, organisational psychology and New View: 2-day workshop (in-person or virtual) + monthly virtual coaching. Public enrolments from 2027 at AU$2,495 pp (announced 26 Nov 2026); customised in-house version. Clients: Squadron Energy (50+ leaders, 8-month coaching, Jul 2025), Digital Realty global program (APAC launch Singapore Feb 2026). Daniel Hummerdal (Director of Safety Leadership/Innovation). Also HOPLAB HOP Fundamentals online, COLAB community, HOPLAB courses in Canada, Southpac Certifications (ISO), Auditor Training Co, Southpac Aerospace (RTO 32353).",
       "baseline_date": "2026-12-09"
     }
   ]
