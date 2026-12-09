@@ -48,9 +48,15 @@ change what the monitor does; the next run picks it up.
      programs or public dates; pricing; accreditations (e.g. NEBOSH,
      IOSH); books, reports or research; partnerships, major clients or
      case studies; new markets or offices; leadership hires.
-   - Read the competitor's own website pages where the environment
-     allows it; otherwise use web search on the competitor's name plus
-     terms like "coaching", "safety leadership", "course", "2026"/"2027".
+   - Read the competitor's own website with
+     `python3 -I monitor/fetch_text.py <url>` (goes through the session
+     proxy; the competitor hosts are on the environment's allowlist —
+     the WebFetch tool cannot resolve them, so don't use it). Also look
+     at their news/blog/events pages where linked. Add web search on the
+     competitor's name plus terms like "coaching", "safety leadership",
+     "course", "2026"/"2027". If a site fails, say so in the digest.
+     A new competitor needs its host added to the environment allowlist
+     (ask Tony to approve).
    - Only report a change you can tie to a source. If a competitor's
      website is "TBC", search its name and note in the digest that the
      website is still unconfirmed.
