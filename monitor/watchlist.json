@@ -3,16 +3,19 @@
   "exclude": [
     {
       "name": "Safety Coach International (our business)",
-      "domains": ["safetycoach.com", "linkedin.com/company/safety-coach-pty-ltd"]
+      "domains": [
+        "safetycoach.com",
+        "linkedin.com/company/safety-coach-pty-ltd"
+      ]
     }
   ],
   "competitors": [
     {
       "name": "Barclayss",
       "website": "https://barclayss.com/",
-      "region": "AU (Adelaide)",
+      "region": "AU (Head office Perth, WA; also Sydney, Melbourne and others)",
       "added_by": "Tony",
-      "baseline": "Safety leadership coaching for high-risk industries and contractors on major projects; personalised coaching, sustainable behaviour change.",
+      "baseline": "Head office Perth WA (St Georges Tce); offices incl. Sydney, Melbourne. Safety leadership coaching (Hogan 360, DiSC), safety culture training, Recognition of Prior Learning, DISC Advanced assessment, Safe Business Index survey, Fatality Free Future podcast, bookstore, workshops page (no public dates).",
       "baseline_date": "2026-12-09"
     },
     {
@@ -37,7 +40,7 @@
       "region": "AU (Perth, WA) - confirmed by Tony",
       "added_by": "Tony",
       "fetch_note": "Site is on Kajabi behind Cloudflare and blocks automated reads; check via web search instead.",
-      "baseline": "Founder Janna Jones. Coaching for individuals/organisations to 'lead with courage, clarity and connection'; audience includes safety leaders and HR/OD leaders. 1:1 Coaching, 6-month intensive (eight 45-min sessions). No safety-specific program seen yet.",
+      "baseline": "Founder Janna Jones (coach/experiential facilitator, leadership and culture change). 1:1 Coaching, 6-month intensive (eight 45-min sessions); leadership programs, experiential workshops, executive advisory; audience includes safety leaders and HR/OD leaders; bi-weekly podcast 'Power Skills with Janna'. No safety-specific program seen yet.",
       "baseline_date": "2026-12-09"
     },
     {
@@ -61,7 +64,7 @@
       "website": "https://sentis.com.au/",
       "region": "AU",
       "added_by": "Claude",
-      "baseline": "Psychology-based safety culture consultancy; leadership coaching against 8 Safety Leadership Competencies (Safety Leadership Assessment).",
+      "baseline": "Psychology-based safety culture consultancy; leadership coaching against 8 Safety Leadership Competencies; Positive Safety Program/Leadership, Positive Safety for Executives, ZEROScale, psychosocial assessments, webinars. Public Positive Safety Open Programs: Melbourne 25 Feb 2027, Brisbane 24 Mar 2027 (no Perth date listed).",
       "baseline_date": "2026-12-09"
     },
     {
@@ -93,7 +96,7 @@
       "website": "https://isclinstitute.academy/",
       "region": "Global (online)",
       "added_by": "Claude",
-      "baseline": "6-week Coaching-Led Safety Leadership Certificate, described as the only NEBOSH-verified coaching-led safety leadership program; first half sold standalone. Dr Megan Tranter. Cohorts seen Sept 2026.",
+      "baseline": "6-week Coaching-Led Safety Leadership Certificate, jointly badged ISCL/NEBOSH (program-level verification), 38 documented coaching hours, counts toward ISCL AfSC/AcSC coach designations; includes LinkedIn badge + 12-month ISCL membership; in-house option. Next cohort 20 Jan 2027 (online) with optional 1-day in-person intensive in Brisbane 21 Apr 2027. Dr Megan Tranter; book 'Clarity in Chaos' (2025).",
       "baseline_date": "2026-12-09"
     },
     {
@@ -109,7 +112,7 @@
       "website": "https://securushealthandsafety.co.uk/iosh-approved-coaching-for-safety/",
       "region": "UK (expanding: Sao Paulo course Dec 2026)",
       "added_by": "Claude",
-      "baseline": "Sole licensee of 2-day IOSH Approved 'Coaching for Safety' course (since 2013), GROW-based; public courses e.g. Knutsford Sept 2026, Sao Paulo Dec 2026.",
+      "baseline": "Sole licensee of 2-day IOSH Approved 'Coaching for Safety' course (since 2013), GROW-based. Upcoming: 9-10 Feb 2027 (East Lancs IOSH group, open to non-members); Live by Zoom 16-17 Mar 2027. Earlier: Knutsford Sept 2026, Sao Paulo Dec 2026.",
       "baseline_date": "2026-12-09"
     },
     {

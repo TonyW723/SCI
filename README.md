@@ -75,10 +75,13 @@ change what the monitor does; the next run picks it up.
    evergreen service pages or old articles. Prioritise Australia/NZ;
    include international items only when they signal a trend or come
    from a potential new entrant to the AU market.
-5. **Dedup and exclude.** Drop anything whose URL is already in
-   `monitor/seen.json`, anything from a business already logged unless
-   it is a genuinely new development, and anything from businesses in
-   the watchlist's `exclude` list (SCI itself).
+5. **Dedup and exclude.** Market items: drop anything whose URL is
+   already in `monitor/seen.json`, or from a business already logged
+   unless it is a genuinely new development. Competitor items: dedup
+   against the competitor's `baseline` (not by URL); log them with the
+   URL plus `#YYYY-MM-DD` of the run so later changes on the same page
+   are not dropped. Always drop anything from businesses in the
+   watchlist's `exclude` list (SCI itself).
 6. **Digest.** Reply in this structure, kept brief:
    - **Headline** (2–3 lines): the week's most important signal for SCI.
    - **Competitor moves:** competitor, what changed, link, and one line
