@@ -1,0 +1,131 @@
+{
+  "_notes": "Competitor watchlist for Safety Coach International (SCI). 'baseline' is the last known state of each competitor's coaching offer; each weekly run compares against it and updates it when something changes. 'added_by' marks who put the competitor on the list.",
+  "exclude": [
+    {
+      "name": "Safety Coach International (our business)",
+      "domains": ["safetycoach.com", "linkedin.com/company/safety-coach-pty-ltd"]
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Barclayss",
+      "website": "https://barclayss.com/",
+      "region": "AU (Adelaide)",
+      "added_by": "Tony",
+      "baseline": "Safety leadership coaching for high-risk industries and contractors on major projects; personalised coaching, sustainable behaviour change.",
+      "baseline_date": "2026-12-09"
+    },
+    {
+      "name": "DEKRA",
+      "website": "https://www.dekra.com/en/behavioral-coaching/",
+      "region": "Global (incl. AU, UK, US)",
+      "added_by": "Tony",
+      "baseline": "Behavioural coaching for leaders and frontline (group and 1:1), work safety training and coaching, BBS programs; runs Safety in Action conference (Orlando, Apr 2027).",
+      "baseline_date": "2026-12-09"
+    },
+    {
+      "name": "PSB Solutions",
+      "website": "https://www.psbsolutions.com.au/",
+      "region": "AU (Perth)",
+      "added_by": "Tony",
+      "baseline": "Psychologist-led. 2-day Safety Leadership Development Program (middle managers/execs), 2-day Safety Leadership Fundamentals (frontline), 1-day Frontline Leadership workshop, safety culture workshop, BBS coaching support, leadership coaching.",
+      "baseline_date": "2026-12-09"
+    },
+    {
+      "name": "Metasphere",
+      "website": "TBC - not found online; confirm with Tony",
+      "region": "AU (assumed)",
+      "added_by": "Tony",
+      "baseline": "Unknown - website not yet identified.",
+      "baseline_date": "2026-12-09"
+    },
+    {
+      "name": "Epigroup",
+      "website": "https://www.epigroup.com.au/",
+      "region": "AU (Perth/WA)",
+      "added_by": "Tony",
+      "baseline": "WHS consultancy positioned on leadership and culture: safety strategy and leader coaching, culture diagnostics and surveys, 'transformational safety'; Baker Hughes on-site safety leadership coaching case study; 'End of the Safety Cop' blog.",
+      "baseline_date": "2026-12-09"
+    },
+    {
+      "name": "Paradigm Safety Consulting",
+      "website": "https://www.paradigmsafety.com.au/",
+      "region": "AU (WA)",
+      "added_by": "Tony",
+      "baseline": "Safety culture assessments and improvement strategies, leadership engagement and team mentoring for WA high-risk industries. No named coaching program found.",
+      "baseline_date": "2026-12-09"
+    },
+    {
+      "name": "Sentis",
+      "website": "https://sentis.com.au/",
+      "region": "AU",
+      "added_by": "Claude",
+      "baseline": "Psychology-based safety culture consultancy; leadership coaching against 8 Safety Leadership Competencies (Safety Leadership Assessment).",
+      "baseline_date": "2026-12-09"
+    },
+    {
+      "name": "BWC Safety",
+      "website": "https://bwcsafety.com.au/",
+      "region": "AU (Sydney/Melbourne)",
+      "added_by": "Claude",
+      "baseline": "Safety leadership coaching and mentoring via site visits; typically ~6 sessions, one every 3 weeks.",
+      "baseline_date": "2026-12-09"
+    },
+    {
+      "name": "Jonah Group",
+      "website": "https://jonahgroup.com.au/",
+      "region": "AU",
+      "added_by": "Claude",
+      "baseline": "Internal safety leadership coaching workshops - builds clients' own internal coaching capability.",
+      "baseline_date": "2026-12-09"
+    },
+    {
+      "name": "HSE Global",
+      "website": "https://www.hseglobal.com/",
+      "region": "AU/NZ",
+      "added_by": "Claude",
+      "baseline": "Safety leadership training plus 1:1 coaching for boards, CEOs and executive teams; Safety Leadership Index 360 assessment.",
+      "baseline_date": "2026-12-09"
+    },
+    {
+      "name": "ISCL - Institute for Safety Coaching and Leadership",
+      "website": "https://isclinstitute.academy/",
+      "region": "Global (online)",
+      "added_by": "Claude",
+      "baseline": "6-week Coaching-Led Safety Leadership Certificate, described as the only NEBOSH-verified coaching-led safety leadership program; first half sold standalone. Dr Megan Tranter. Cohorts seen Sept 2026.",
+      "baseline_date": "2026-12-09"
+    },
+    {
+      "name": "Performance Consultants",
+      "website": "https://www.performanceconsultants.com/solutions/coaching-for-safety-performance/",
+      "region": "Global (UK-based)",
+      "added_by": "Claude",
+      "baseline": "Coaching for Safety Performance program (construction, engineering, nuclear); 90-min online 'Safety Exchange' sessions; built Umicore's Coaching for Safety program.",
+      "baseline_date": "2026-12-09"
+    },
+    {
+      "name": "Securus Health & Safety (Michael Emery)",
+      "website": "https://securushealthandsafety.co.uk/iosh-approved-coaching-for-safety/",
+      "region": "UK (expanding: Sao Paulo course Dec 2026)",
+      "added_by": "Claude",
+      "baseline": "Sole licensee of 2-day IOSH Approved 'Coaching for Safety' course (since 2013), GROW-based; public courses e.g. Knutsford Sept 2026, Sao Paulo Dec 2026.",
+      "baseline_date": "2026-12-09"
+    },
+    {
+      "name": "ProAct Safety",
+      "website": "https://proactsafety.com/",
+      "region": "US/Global",
+      "added_by": "Claude",
+      "baseline": "Leadership Safety Coaching Workshop (claims up to 55% accident reduction year 1); supervisory safety coaching articles; CEO Shawn Galloway.",
+      "baseline_date": "2026-12-09"
+    },
+    {
+      "name": "Propulo Consulting",
+      "website": "https://www.propulo.com/",
+      "region": "US/Global",
+      "added_by": "Claude",
+      "baseline": "Executive Safety Coaching subscription membership (monthly sessions); BBS 2.0 coaching model; coached Sempra senior leaders (2024).",
+      "baseline_date": "2026-12-09"
+    }
+  ]
+}
