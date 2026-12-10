@@ -1,9 +1,10 @@
 {
-  "_notes": "OneDrive upload target for the reports. Uploads need the Microsoft 365 connector's Files.ReadWrite.All permission (refused as of 2026-12-10: connector has Files.Read only). Create 'Competitor Watch' inside the SCI folder on first successful run and record its id in folder_id.",
+  "_notes": "OneDrive upload target for the reports. Upload each run's files into folder_id with conflictBehavior 'replace'. Write access (Files.ReadWrite.All) granted by Tony 2026-12-10.",
   "drive_id": "b!6NTCL7fl30SKfvrXtoNY-iz3Zz8EdeFLv3nwWcYfKqEtWOgfQoU7SZhK7_n_FfnQ",
   "parent_folder": "Documents/SCI",
   "parent_folder_id": "01Q6GIQPAOJ7LX23INR5D3Y3BBCK7QIFM4",
   "folder_name": "Competitor Watch",
-  "folder_id": null,
-  "status": "blocked: missing Files.ReadWrite.All"
+  "folder_id": "01Q6GIQPDK7ECWUY5K6BDJKCBW7EXQIKFP",
+  "status": "working (first upload 2026-12-10)",
+  "folder_url": "https://wittcombconsulting-my.sharepoint.com/personal/tony_wittcombconsulting_com/Documents/SCI/Competitor%20Watch"
 }
