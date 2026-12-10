@@ -708,7 +708,8 @@
     "date_first_seen": "2026-12-09",
     "type": "competitor",
     "region": "Global (AU in-person)",
-    "published_date": "2026-12 (enrolment open)"
+    "published_date": "2026-12 (enrolment open)",
+    "so_what": "Closest like-for-like on credentials: NEBOSH badge plus a coach designation pathway, now with an in-person day in Australia. Foundations needs a clear answer on credentials, or a clear case for practical in-house delivery."
   },
   {
     "url": "https://securushealthandsafety.co.uk/iosh-approved-coaching-for-safety/#2026-12-09",
@@ -717,7 +718,8 @@
     "date_first_seen": "2026-12-09",
     "type": "competitor",
     "region": "UK / online",
-    "published_date": "2026-12 (listed)"
+    "published_date": "2026-12 (listed)",
+    "so_what": "Zoom delivery makes it bookable from Australia, but UK hours limit the threat. Worth watching if they add an APAC-time cohort."
   },
   {
     "url": "https://sentis.com.au/upcoming-events/#2026-12-09",
@@ -726,7 +728,8 @@
     "date_first_seen": "2026-12-09",
     "type": "competitor",
     "region": "AU",
-    "published_date": "2026-12 (listed)"
+    "published_date": "2026-12 (listed)",
+    "so_what": "No Perth public date. Leaves room for a Perth public Foundations date."
   },
   {
     "url": "https://southpacinternational.com/news/safety-leadership-program-now-available-as-a-public-course",
@@ -735,6 +738,7 @@
     "date_first_seen": "2026-12-09",
     "type": "competitor",
     "region": "AU/NZ",
-    "published_date": "2026-11-26"
+    "published_date": "2026-11-26",
+    "so_what": "Same format as Foundations (2 days plus coaching), publicly bookable at AU$2,495. Buyers now have a published price point to compare against."
   }
 ]

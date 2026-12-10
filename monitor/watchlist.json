@@ -22,7 +22,16 @@
       "region": "AU (Head office Perth, WA; also Sydney, Melbourne and others)",
       "added_by": "Tony",
       "baseline": "Head office Perth WA (St Georges Tce); offices incl. Sydney, Melbourne. Safety leadership coaching (Hogan 360, DiSC), safety culture training, Recognition of Prior Learning, DISC Advanced assessment, Safe Business Index survey, Fatality Free Future podcast, bookstore, workshops page (no public dates).",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "Safety leadership coaching; safety culture training; workshops",
+        "duration": "Not published",
+        "coaching": "Yes, 1:1 (Hogan 360, DiSC)",
+        "credential": "Recognition of Prior Learning offered",
+        "delivery": "On-site / in-house",
+        "locations": "Perth HQ; Sydney, Melbourne and others",
+        "price": "Not published"
+      }
     },
     {
       "name": "DEKRA",
@@ -30,7 +39,16 @@
       "region": "Global (incl. AU, UK, US)",
       "added_by": "Tony",
       "baseline": "Behavioural coaching for leaders and frontline (group and 1:1), work safety training and coaching, BBS programs; runs Safety in Action conference (Orlando, Apr 2027).",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "Behavioural coaching (group and 1:1); BBS programs",
+        "duration": "Not published",
+        "coaching": "Yes",
+        "credential": "None noted",
+        "delivery": "On-site / in-house",
+        "locations": "Global",
+        "price": "Not published"
+      }
     },
     {
       "name": "PSB Solutions",
@@ -38,7 +56,16 @@
       "region": "AU (Perth)",
       "added_by": "Tony",
       "baseline": "Psychologist-led. Safety workshops: 2-day Safety Leadership Development Program (middle managers/execs), 2-day Safety Leadership Fundamentals (frontline), Behaviour Based Safety Master Class, Psychology of Safety for Safety Advisors, Define and Develop your Safety Culture. Also Psychosocial Risk Management Master Class, fatigue, stress, communication/influence, team workshops; 45-60 min lunch & learn sessions; leadership coaching. No public dates or prices on site.",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "Safety Leadership Development Program; Safety Leadership Fundamentals; BBS Master Class",
+        "duration": "2 days (each program)",
+        "coaching": "Leadership coaching offered separately",
+        "credential": "Psychologist-led",
+        "delivery": "In-house, customisable",
+        "locations": "Perth",
+        "price": "Not published"
+      }
     },
     {
       "name": "Power Skills Development",
@@ -47,7 +74,16 @@
       "added_by": "Tony",
       "fetch_note": "Site is on Kajabi behind Cloudflare and blocks automated reads; check via web search instead.",
       "baseline": "Founder Janna Jones (coach/experiential facilitator, leadership and culture change). 1:1 Coaching, 6-month intensive (eight 45-min sessions); leadership programs, experiential workshops, executive advisory; audience includes safety leaders and HR/OD leaders; bi-weekly podcast 'Power Skills with Janna'. No safety-specific program seen yet.",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "1:1 leadership coaching (6-month intensive)",
+        "duration": "6 months, eight 45-min sessions",
+        "coaching": "Yes, 1:1",
+        "credential": "None noted",
+        "delivery": "Not published",
+        "locations": "Perth",
+        "price": "Not published"
+      }
     },
     {
       "name": "Epigroup",
@@ -55,7 +91,16 @@
       "region": "AU (Perth/WA)",
       "added_by": "Tony",
       "baseline": "WHS consultancy positioned on leadership and culture: safety strategy and leader coaching, culture diagnostics and surveys, 'transformational safety'; Baker Hughes on-site safety leadership coaching case study; 'End of the Safety Cop' blog.",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "Safety strategy and leader coaching; culture diagnostics",
+        "duration": "Not published",
+        "coaching": "Yes, incl. on-site (Baker Hughes)",
+        "credential": "None noted",
+        "delivery": "On-site / in-house",
+        "locations": "Perth / WA",
+        "price": "Not published"
+      }
     },
     {
       "name": "Paradigm Safety Consulting",
@@ -63,7 +108,16 @@
       "region": "AU (WA) - confirmed by Tony",
       "added_by": "Tony",
       "baseline": "Safety culture assessments and improvement strategies, leadership engagement and team mentoring for WA high-risk industries. No named coaching program found.",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "Safety culture assessment and improvement; leader mentoring",
+        "duration": "Not published",
+        "coaching": "Mentoring",
+        "credential": "None noted",
+        "delivery": "On-site / in-house",
+        "locations": "WA",
+        "price": "Not published"
+      }
     },
     {
       "name": "Sentis",
@@ -71,7 +125,16 @@
       "region": "AU",
       "added_by": "Claude",
       "baseline": "Psychology-based safety culture consultancy; leadership coaching against 8 Safety Leadership Competencies; Positive Safety Program/Leadership, Positive Safety for Executives, ZEROScale, psychosocial assessments, webinars. Public Positive Safety Open Programs: Melbourne 25 Feb 2027, Brisbane 24 Mar 2027 (no Perth date listed).",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "Positive Safety open program; leadership coaching (8 competencies)",
+        "duration": "Not published",
+        "coaching": "Yes",
+        "credential": "Psychology-based; Safety Leadership Assessment",
+        "delivery": "Public open programs and in-house",
+        "locations": "Melbourne 25 Feb 2027; Brisbane 24 Mar 2027",
+        "price": "Not published"
+      }
     },
     {
       "name": "BWC Safety",
@@ -79,7 +142,16 @@
       "region": "AU (Sydney/Melbourne)",
       "added_by": "Claude",
       "baseline": "Safety leadership coaching and mentoring via site visits; typically ~6 sessions, one every 3 weeks.",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "Safety leadership training and coaching via site visits",
+        "duration": "About 6 sessions, 1 every 3 weeks",
+        "coaching": "Yes, on site",
+        "credential": "AIHS corporate partner",
+        "delivery": "On-site",
+        "locations": "Melbourne, Sydney, Newcastle, Brisbane, Gold Coast",
+        "price": "Not published"
+      }
     },
     {
       "name": "Jonah Group",
@@ -87,7 +159,16 @@
       "region": "AU",
       "added_by": "Claude",
       "baseline": "Internal safety leadership coaching workshops - builds clients' own internal coaching capability.",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "Internal safety leadership coaching workshops; HOP; Limbic Safety",
+        "duration": "Not published",
+        "coaching": "Builds client's internal coaches",
+        "credential": "None noted",
+        "delivery": "In-house",
+        "locations": "Byron Bay NSW; national",
+        "price": "Not published"
+      }
     },
     {
       "name": "HSE Global",
@@ -95,7 +176,16 @@
       "region": "AU/NZ",
       "added_by": "Claude",
       "baseline": "Safety leadership training plus 1:1 coaching for boards, CEOs and executive teams; Safety Leadership Index 360 assessment.",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "Safety leadership training plus 1:1 executive coaching",
+        "duration": "Not published",
+        "coaching": "Yes, 1:1 for executives",
+        "credential": "Safety Leadership Index (360)",
+        "delivery": "In-house",
+        "locations": "AU / NZ",
+        "price": "Not published"
+      }
     },
     {
       "name": "ISCL - Institute for Safety Coaching and Leadership",
@@ -103,7 +193,16 @@
       "region": "Global (online)",
       "added_by": "Claude",
       "baseline": "6-week Coaching-Led Safety Leadership Certificate, jointly badged ISCL/NEBOSH (program-level verification), 38 documented coaching hours, counts toward ISCL AfSC/AcSC coach designations; includes LinkedIn badge + 12-month ISCL membership; in-house option. Next cohort 20 Jan 2027 (online) with optional 1-day in-person intensive in Brisbane 21 Apr 2027. Dr Megan Tranter; book 'Clarity in Chaos' (2025).",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "Coaching-Led Safety Leadership Certificate",
+        "duration": "6 weeks; 38 documented coaching hours",
+        "coaching": "Yes, core of program",
+        "credential": "NEBOSH-verified (joint badge); counts toward ISCL coach designations",
+        "delivery": "Online, optional 1-day in person",
+        "locations": "Online cohort 20 Jan 2027; Brisbane 21 Apr 2027",
+        "price": "Not published"
+      }
     },
     {
       "name": "Performance Consultants",
@@ -111,7 +210,16 @@
       "region": "Global (UK-based)",
       "added_by": "Claude",
       "baseline": "Coaching for Safety Performance program (construction, engineering, nuclear); 90-min online 'Safety Exchange' sessions; built Umicore's Coaching for Safety program.",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "Coaching for Safety Performance",
+        "duration": "2-day workshop plus monthly follow-up calls",
+        "coaching": "Yes",
+        "credential": "None noted",
+        "delivery": "In-house",
+        "locations": "Global (UK-based)",
+        "price": "Not published"
+      }
     },
     {
       "name": "Securus Health & Safety (Michael Emery)",
@@ -119,7 +227,16 @@
       "region": "UK (expanding: Sao Paulo course Dec 2026)",
       "added_by": "Claude",
       "baseline": "Sole licensee of 2-day IOSH Approved 'Coaching for Safety' course (since 2013), GROW-based. Upcoming: 9-10 Feb 2027 (East Lancs IOSH group, open to non-members); Live by Zoom 16-17 Mar 2027. Earlier: Knutsford Sept 2026, Sao Paulo Dec 2026.",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "IOSH Approved Coaching for Safety",
+        "duration": "2 days",
+        "coaching": "Teaches coaching skills (GROW)",
+        "credential": "IOSH Approved",
+        "delivery": "Public and Live by Zoom",
+        "locations": "UK 9-10 Feb 2027; Zoom 16-17 Mar 2027",
+        "price": "Not published"
+      }
     },
     {
       "name": "ProAct Safety",
@@ -127,7 +244,16 @@
       "region": "US/Global",
       "added_by": "Claude",
       "baseline": "Leadership Safety Coaching Workshop (claims up to 55% accident reduction year 1); supervisory safety coaching articles; CEO Shawn Galloway.",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "Leadership Safety Coaching Workshop",
+        "duration": "Not published",
+        "coaching": "Yes",
+        "credential": "None noted",
+        "delivery": "In-house",
+        "locations": "US / global",
+        "price": "Not published"
+      }
     },
     {
       "name": "Propulo Consulting",
@@ -135,7 +261,16 @@
       "region": "US/Global",
       "added_by": "Claude",
       "baseline": "Executive Safety Coaching subscription membership (monthly sessions); BBS 2.0 coaching model; coached Sempra senior leaders (2024).",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "Executive Safety Coaching membership",
+        "duration": "Monthly sessions (subscription)",
+        "coaching": "Yes, executives",
+        "credential": "None noted",
+        "delivery": "Virtual",
+        "locations": "US / global",
+        "price": "Not published"
+      }
     },
     {
       "name": "Southpac International Group (incl. HOPLAB)",
@@ -144,7 +279,27 @@
       "added_by": "Tony",
       "fetch_note": "Read the news page and https://hoplab.org/courses/safety-leadership-program. Public dates on HOPLAB load by script and are not readable; find them via web search.",
       "baseline": "Safety Leadership Program grounded in HOP, organisational psychology and New View: 2-day workshop (in-person or virtual) + monthly virtual coaching. Public enrolments from 2027 at AU$2,495 pp (announced 26 Nov 2026); customised in-house version. Clients: Squadron Energy (50+ leaders, 8-month coaching, Jul 2025), Digital Realty global program (APAC launch Singapore Feb 2026). Daniel Hummerdal (Director of Safety Leadership/Innovation). Also HOPLAB HOP Fundamentals online, COLAB community, HOPLAB courses in Canada, Southpac Certifications (ISO), Auditor Training Co, Southpac Aerospace (RTO 32353).",
-      "baseline_date": "2026-12-09"
+      "baseline_date": "2026-12-09",
+      "offer": {
+        "program": "Safety Leadership Program (HOP-based)",
+        "duration": "2-day workshop plus monthly virtual coaching",
+        "coaching": "Yes, monthly virtual",
+        "credential": "None stated for program",
+        "delivery": "In person or virtual; public from 2027 and in-house",
+        "locations": "AU / NZ; public dates TBC",
+        "price": "AU$2,495 per person (public)"
+      }
     }
-  ]
+  ],
+  "sci_reference": {
+    "_notes": "SCI's own offer, shown as the first row of the Price & Format comparison. Tony fills or corrects these; the monitor never searches or reports on SCI.",
+    "name": "SCI - Safety Coaching Foundations",
+    "program": "Safety Coaching Foundations workshop",
+    "duration": "2 days",
+    "coaching": "To confirm",
+    "credential": "To confirm",
+    "delivery": "To confirm",
+    "locations": "To confirm",
+    "price": "To confirm"
+  }
 }

@@ -26,6 +26,8 @@ indexed LinkedIn posts/articles, which is reliable and ToS-clean.
   with a `baseline` (last known state of its coaching offer) that each
   run compares against. Also lists businesses to **exclude** (SCI
   itself). Tony edits this file to add or remove competitors.
+- **Reports:** `monitor/reports/` — the cumulative Excel tracker
+  (rebuilt weekly) and monthly Word reports, in SCI branding.
 - **State:** `monitor/seen.json` — every item already reported, used so
   each digest shows only new items. Entries from 2026-12-09 onward also
   carry `type`, `region` and `published_date`.
@@ -91,17 +93,41 @@ change what the monitor does; the next run picks it up.
    - Note any competitor that could not be checked (and why).
 7. **Save.** Append new items to `monitor/seen.json` (`url`, `business`,
    `summary`, `date_first_seen` = today, `type` = `competitor` or
-   `market`, `region`, `published_date` where known), and save any
+   `market`, `region`, `published_date` where known, `so_what` = the
+   digest's "So what for SCI" line), and save any
    updated baselines in `monitor/watchlist.json`. Commit as
    `Weekly monitor: N new items (YYYY-MM-DD)` and push to `main`. If
    nothing changed, skip the commit. If the push fails, send a
    "Safety monitor FAILED:" push notification with the error.
-8. **Notify.** Send a push notification with a one-line summary that
+8. **Reports.** Build the SCI-branded reports (brand settings in
+   `monitor/brand.py`, logo in `monitor/assets/`):
+   - If `import docx, openpyxl` fails, run
+     `python3 -m pip install -q python-docx openpyxl defusedxml`.
+   - **Every run:** `python3 monitor/build_excel.py YYYY-MM-DD` (today)
+     rebuilds `monitor/reports/SCI Competitor Watch.xlsx` from
+     `seen.json` and `watchlist.json`. Recalculate it with the xlsx
+     skill's `recalc.py` when available, and check it reports no errors.
+   - **First run of each month:** write
+     `monitor/reports/narrative/YYYY-MM.json` for the previous month
+     (same keys as `2026-12.json`: covers, headline, price_intro,
+     market_none, actions, coverage), in Tony's voice: Australian
+     English, no em dashes, no banned words (check with
+     `brand.style_check`). Then run
+     `python3 monitor/build_word.py YYYY-MM YYYY-MM-DD` to produce
+     `SCI Competitor Watch - <Month YYYY>.docx`. Render it to PDF and
+     look at it; keep it to 2 to 3 pages by cutting words, not text size.
+   - Attach the Excel file (and the Word report when one is made) to
+     the reply with SendUserFile.
+   - Upload the same files to OneDrive per `monitor/onedrive.json`
+     (replace existing). If the upload is refused, say so in one line
+     in the digest and carry on; don't retry.
+   - Commit the reports with the run's other changes.
+9. **Notify.** Send a push notification with a one-line summary that
    leads with the most important item (e.g. "Safety monitor: ISCL
    launched 2027 cohorts; 2 other items").
-9. **Monthly roll-up.** On the first run of each month, add a short
+10. **Monthly roll-up.** On the first run of each month, add a short
    "Last month in review" section to the digest: 3–5 bullets on trends
    across competitors and the market, and any suggested watchlist
    additions or removals for Tony to approve.
-10. Keep replies brief; this session runs indefinitely and its history
+11. Keep replies brief; this session runs indefinitely and its history
     grows each week.
